@@ -1,0 +1,41 @@
+{
+  "name": "shiftsgarden",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run checks && next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "checks": "npm run lint && npm run typecheck && npm test",
+    "worker": "node --env-file-if-exists=.env --env-file-if-exists=.env.development.local --import tsx src/server/worker.ts",
+    "db:migrate": "node --env-file-if-exists=.env --env-file-if-exists=.env.development.local scripts/migrate.mjs"
+  },
+  "dependencies": {
+    "ai": "latest",
+    "better-auth": "latest",
+    "drizzle-orm": "latest",
+    "lucide-react": "latest",
+    "next": "latest",
+    "pg": "latest",
+    "tsx": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/pg": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}
